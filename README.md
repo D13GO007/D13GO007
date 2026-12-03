@@ -1,4 +1,4 @@
-## Diego Rodríguez
+## Diego Andrés Rodríguez Martínez
 
 Desarrollador de software en Cali, Colombia. Construyo sistemas que la gente usa en su trabajo diario: un punto de venta que corre en tres comercios, módulos de la plataforma de calidad académica de una universidad y herramientas de datos para la toma de decisiones.
 
@@ -29,4 +29,4 @@ Desarrollador de software en Cali, Colombia. Construyo sistemas que la gente usa
 
 ### Contacto
 
-[LinkedIn](https://www.linkedin.com/in/andres-mart%C3%ADnez-3a002031b/) · diegoandresrm43210@gmail.com
+[LinkedIn](https://www.linkedin.com/in/diego-andres-rodriguez-martinez/) · diegoandresrm43210@gmail.com
